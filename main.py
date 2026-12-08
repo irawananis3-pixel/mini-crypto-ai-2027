@@ -9,9 +9,9 @@ one line, no trailing newline.
 import os
 
 LINE = (
-    "By December 2027, an autonomous AI agent will earn its first "
-    "$1 million in on-chain fees and pay its own compute bill "
-    "\u2014 no human ever touched its wallet."
+    "In 2027, an autonomous AI agent will earn $1 million in on-chain "
+    "fees and spend it on compute \u2014 the first business with no "
+    "employees and no bank account."
 )
 
 
